@@ -11,3 +11,4 @@ wheels/
 wandb/
 logs/
 MUJOCO_LOG.TXT
+graphify-out
